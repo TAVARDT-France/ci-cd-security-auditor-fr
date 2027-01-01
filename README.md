@@ -183,4 +183,4 @@ Architecture de sécurité alignée sur le guide OWASP Top 10 CI/CD Security Ris
 
 ***
 
-© 2026 TAVARDT. Tous droits réservés.
+© 2027 TAVARDT. Tous droits réservés.
